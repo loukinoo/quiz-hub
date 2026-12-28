@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <meta name="description" content="Piattaforma di studio e simulazione d'esame multi-materia.">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quiz">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <select id="subject-selector" class="subject-select" aria-label="Materia" onchange="window.app.switchSubject(this.value)"></select>
+
+      <nav class="nav-tabs" aria-label="Modalità">
+        <button class="tab-btn active" id="tab-practice" onclick="window.app.switchView('practice')">Allena</button>
+        <button class="tab-btn" id="tab-exam" onclick="window.app.switchView('exam')">Esame</button>
+        <button class="tab-btn" id="tab-mistakes" onclick="window.app.switchView('mistakes')">
+          Errori <span class="badge" id="mistakes-count-badge" style="display: none;">0</span>
+        </button>
+        <button class="tab-btn" id="tab-archive" onclick="window.app.switchView('archive')">Archivio</button>
+      </nav>
+
+      <button class="icon-btn" id="btn-theme-toggle" aria-label="Cambia tema" title="Cambia tema" onclick="window.app.toggleTheme()">
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="main-container">
+
+    <section class="filter-section" id="filter-section">
+      <div class="search-box">
+        <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input type="text" id="global-search-input" class="search-input" placeholder="Cerca domanda o parola chiave..." oninput="window.app.onSearchInput(this.value)">
+        <button type="button" id="btn-clear-search" class="search-clear" aria-label="Pulisci ricerca" style="display: none;" onclick="window.app.clearSearch()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="pill-strip" id="topic-chips-container"></div>
+    </section>
+
+    <!-- Practice -->
+    <section id="view-practice" class="view-section">
+      <div class="progress-track">
+        <div class="progress-fill" id="practice-progress-fill"></div>
+      </div>
+
+      <div class="study-toolbar">
+        <div class="study-meta">
+          <span id="card-counter">0 / 0</span>
+          <span id="session-stats" class="session-stats"></span>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="btn btn-ghost" id="btn-shuffle" onclick="window.app.shuffleQuestions()">Mescola</button>
+          <button type="button" class="btn btn-ghost" id="btn-bookmark" onclick="window.app.toggleBookmark()">Salva</button>
+        </div>
+      </div>
+
+      <article class="card" id="practice-card">
+        <div class="card-head">
+          <span class="card-label" id="card-topic-tag"></span>
+          <span class="note-pill" id="card-note-badge" style="display: none;">Nota appunti</span>
+        </div>
+
+        <h2 class="question-text" id="card-question-text"></h2>
+        <div class="options-grid" id="card-options-container"></div>
+        <div class="feedback-box" id="card-feedback-box"></div>
+
+        <div class="card-foot">
+          <button type="button" class="btn" id="btn-prev-q" onclick="window.app.prevQuestion()">← Precedente</button>
+          <span class="kbd-hint">1–4 rispondi · → avanti · S salva</span>
+          <button type="button" class="btn btn-primary" id="btn-next-q" onclick="window.app.nextQuestion()">Successiva →</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Exam -->
+    <section id="view-exam" class="view-section" style="display: none;">
+      <div class="card exam-start-card" id="exam-start-card">
+        <h2 class="exam-start-title" id="exam-start-title">Simulazione d'esame</h2>
+        <p class="exam-start-meta" id="exam-start-meta"></p>
+        <button type="button" class="btn btn-primary" id="btn-start-exam" onclick="window.app.startNewExam()">Inizia simulazione</button>
+      </div>
+
+      <div class="exam-wrap" id="exam-active-wrap" style="display: none;">
+        <div class="exam-bar">
+          <span class="exam-progress-text" id="exam-progress-text">0 / 30 risposte</span>
+          <span class="timer-val" id="exam-timer-display"><span id="timer-val">30:00</span></span>
+          <button type="button" class="btn btn-primary btn-sm" id="btn-submit-exam" onclick="window.app.submitExam()">Consegna</button>
+        </div>
+
+        <div class="confirm-banner" id="exam-confirm-banner" style="display: none;">
+          <span>Mancano <strong id="unanswered-count-text">0</strong> risposte. Vuoi consegnare comunque?</span>
+          <div class="confirm-actions">
+            <button type="button" class="btn btn-sm" onclick="window.app.dismissExamConfirm()">Continua</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="window.app.submitExam(true)">Consegna</button>
+          </div>
+        </div>
+
+        <div class="exam-nav-grid" id="exam-nav-grid"></div>
+
+        <article class="card" id="exam-card">
+          <div class="card-head">
+            <span class="card-label" id="exam-card-topic-tag"></span>
+            <span class="card-label" id="exam-card-counter"></span>
+          </div>
+          <h2 class="question-text" id="exam-question-text"></h2>
+          <div class="options-grid" id="exam-options-container"></div>
+          <div class="card-foot">
+            <button type="button" class="btn" id="btn-exam-prev" onclick="window.app.examPrev()">← Precedente</button>
+            <span class="kbd-hint">1–4 rispondi · ←/→ naviga</span>
+            <button type="button" class="btn btn-primary" id="btn-exam-next" onclick="window.app.examNext()">Successiva →</button>
+          </div>
+        </article>
+      </div>
+
+      <div id="exam-results-card" style="display: none;">
+        <div class="card results-summary">
+          <div class="score-display" id="exam-final-score">0 / 0</div>
+          <p class="score-subtitle" id="exam-status-text"></p>
+          <div class="stats-row">
+            <div class="stat-tile">
+              <div class="stat-val is-success" id="stat-correct-count">0</div>
+              <div class="stat-label">Corrette</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-val is-error" id="stat-wrong-count">0</div>
+              <div class="stat-label">Errate</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-val" id="stat-accuracy-pct">0%</div>
+              <div class="stat-label">Esito</div>
+            </div>
+          </div>
+          <div class="results-actions">
+            <button type="button" class="btn btn-primary" onclick="window.app.startNewExam()">Nuova simulazione</button>
+            <button type="button" class="btn" onclick="window.app.reviewExamErrors()">Vai a Errori</button>
+          </div>
+        </div>
+
+        <div id="exam-review-section" style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem;">
+          <div class="section-head">
+            <h3 class="section-title">Revisione</h3>
+            <div class="segmented">
+              <button type="button" class="segmented-btn active" id="btn-review-wrong" onclick="window.app.setExamReviewFilter('wrong')">Solo errori</button>
+              <button type="button" class="segmented-btn" id="btn-review-all" onclick="window.app.setExamReviewFilter('all')">Tutte</button>
+            </div>
+          </div>
+          <div class="item-list" id="exam-review-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mistakes -->
+    <section id="view-mistakes" class="view-section" style="display: none;">
+      <div class="card empty-state" id="no-mistakes-box">
+        <p>Nessun errore registrato per questa materia.</p>
+        <button type="button" class="btn btn-primary" onclick="window.app.switchView('practice')">Vai ad Allena</button>
+      </div>
+
+      <div id="mistakes-list-wrap" style="display: none; flex-direction: column; gap: 0.9rem;">
+        <div class="section-head">
+          <h2 class="section-title" id="mistakes-heading">0 errori da ripassare</h2>
+          <div class="section-actions">
+            <button type="button" class="btn btn-ghost" id="btn-clear-mistakes" onclick="window.app.clearAllMistakes()">Svuota</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-start-mistakes-quiz" onclick="window.app.startMistakesQuiz()">Ripassa come quiz</button>
+          </div>
+        </div>
+        <div class="item-list" id="mistakes-items-list"></div>
+      </div>
+
+      <div id="mistakes-quiz-wrap" style="display: none; flex-direction: column; gap: 0.9rem;">
+        <div class="section-head">
+          <span class="study-meta" id="mistakes-quiz-counter">1 / 1</span>
+          <button type="button" class="btn btn-ghost" onclick="window.app.stopMistakesQuiz()">Torna alla lista</button>
+        </div>
+        <article class="card">
+          <div class="card-head">
+            <span class="card-label" id="mq-topic"></span>
+          </div>
+          <h2 class="question-text" id="mq-question"></h2>
+          <div class="options-grid" id="mq-options"></div>
+          <div class="feedback-box" id="mq-feedback"></div>
+          <div class="card-foot">
+            <span class="kbd-hint">1–4 rispondi · → avanti</span>
+            <button type="button" class="btn btn-primary" id="btn-mq-next" onclick="window.app.nextMistakeQuiz()">Successiva →</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Archive -->
+    <section id="view-archive" class="view-section" style="display: none;">
+      <div class="section-head">
+        <h2 class="section-title"><span id="archive-count">0</span> domande</h2>
+      </div>
+      <div class="item-list" id="archive-items-list"></div>
+      <div class="more-wrap">
+        <button type="button" class="btn" id="btn-archive-more" style="display: none;" onclick="window.app.loadMoreArchive()">Mostra altre 50</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

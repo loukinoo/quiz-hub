@@ -1,0 +1,19 @@
+{
+  "name": "IULM Quiz",
+  "short_name": "Quiz",
+  "description": "Quiz ed esami simulati multi-materia.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

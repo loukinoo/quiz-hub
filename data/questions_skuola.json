@@ -1,0 +1,533 @@
+[
+  {
+    "id": "skuola_iulm_001",
+    "question": "L'effetto dote porta a:",
+    "type": "multiple_choice",
+    "options": [
+      "Sovrastimare il valore di un oggetto per il solo fatto di averlo posseduto o essersi abituati a una sua caratteristica.",
+      "Concentrare prevalentemente i propri acquisti nei periodi dell'anno in cui è possibile beneficiare di sconti e promozioni.",
+      "Considerare in modo differente guadagni o perdite in base ai termini (positivi o negativi) con cui viene presentata la situazione decisionale."
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_002",
+    "question": "Cosa postula la legge di Weber?",
+    "type": "multiple_choice",
+    "options": [
+      "Più debole è il valore dello stimolo iniziale più grande dev'essere la quantità addizionale di stimolazione affinché questa venga percepita.",
+      "Maggiore è l'intensità dello stimolo iniziale maggiore dev'essere la quantità addizionale di stimolazione affinché questa venga percepita.",
+      "Più forte è il valore dello stimolo iniziale più piccola dev'essere la quantità addizionale di stimolazione affinché questa venga percepita."
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_003",
+    "question": "Nel passaggio dal modello a una componente al modello a due componenti dell'atteggiamento qual è il componente che viene aggiunto?",
+    "type": "multiple_choice",
+    "options": [
+      "Componente di predisposizione all'azione",
+      "Componente affettiva",
+      "Componente di valutazione"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_004",
+    "question": "Secondo il modello di Schwarz:",
+    "type": "multiple_choice",
+    "options": [
+      "I valori si possono raggruppare in domini motivazionali o aree",
+      "I valori fondamentali sono 3",
+      "Le emozioni di base sono 7"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_005",
+    "question": "Per apprendimento sociale Bandura intende:",
+    "type": "multiple_choice",
+    "options": [
+      "Apprendimento dei comportamenti sociali",
+      "Apprendimento associativo",
+      "Apprendimento per imitazione"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_006",
+    "question": "Secondo la teoria ipodermica o teoria del proiettile magico:",
+    "type": "multiple_choice",
+    "options": [
+      "Le risposte ai messaggi non sono immediate e dirette",
+      "Le risposte ai messaggi sono uguali per tutti i destinatari",
+      "I messaggi possono essere recepiti nello stesso modo da tutti i destinatari"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_007",
+    "question": "L'agenda setting proposta dai mass media può attivare nei fruitori l'euristica della:",
+    "type": "multiple_choice",
+    "options": [
+      "Ancoraggio",
+      "Rappresentatività",
+      "Disponibilità"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_008",
+    "question": "La teoria di Paul Ekman (1982) sostiene:",
+    "type": "multiple_choice",
+    "options": [
+      "La mancanza fin dalla nascita di espressioni emotiva differenti in risposta a specifici stimoli",
+      "La non universalità delle espressioni facciali",
+      "L'universalità delle espressioni facciali"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_009",
+    "question": "La gestione di impresa con orientamento market-driven è caratterizzata da:",
+    "type": "multiple_choice",
+    "options": [
+      "Dimensione culturale, dimensione di analisi, dimensione di monitoraggio",
+      "Dimensione culturale, dimensione di analisi, dimensione di azione",
+      "Dimensione di monitoraggio, dimensione di analisi, dimensione di azione"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_010",
+    "question": "Le critiche maggiori agli esperimenti di Milgram sull'autorità hanno riguardato:",
+    "type": "multiple_choice",
+    "options": [
+      "L'eccessivo carico economico e di tempo necessario per la realizzazione dell'esperimento",
+      "I problemi etici relativi ai potenziali danni psicologici arrecati ai soggetti sperimentali",
+      "La credibilità del suo disegno sperimentale"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_011",
+    "question": "Secondo il modello proposto da Chaudhuri (2006):",
+    "type": "multiple_choice",
+    "options": [
+      "È solo l'ambiente che influenza le motivazioni principali nei processi decisionali e nel comportamento del consumatore",
+      "Le emozioni influenzano le motivazioni principali nei processi decisionali e nel comportamento del consumatore",
+      "Sono solo i messaggi pubblicitari che influenzano le motivazioni principali nei processi decisionali e nel comportamento del consumatore"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_012",
+    "question": "Su quale emozione si basa il marketing della memoria?",
+    "type": "multiple_choice",
+    "options": [
+      "La nostalgia",
+      "La tenerezza",
+      "Il rimpianto"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_013",
+    "question": "Secondo la Teoria dell'identità sociale (Tajfel e Turner 1979)?:",
+    "type": "multiple_choice",
+    "options": [
+      "L'enfatizzazione o il mantenimento della stima di sé rappresenta la motivazione per cui le persone si sottraggono all'interazione di gruppo",
+      "L'identità sociale è determinata da aspetti genetici",
+      "L'identità sociale è l'identità comune dei membri di un gruppo"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_014",
+    "question": "Quale posizione sostiene la Teoria dei Feedback Espressivi di Paul Ekman?",
+    "type": "multiple_choice",
+    "options": [
+      "Le emozioni hanno un carattere innato o indipendente dalla cultura di appartenenza",
+      "Le emozioni non si manifestano quasi sempre a livello cognitivo prima e fisiologico poi",
+      "Le emozioni hanno un carattere culturale e dipendono dall'educazione appresa nel proprio contesto socio-culturale"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_015",
+    "question": "Quando si verifica la sinestesia?",
+    "type": "multiple_choice",
+    "options": [
+      "Quando lo stimolo di un senso è in grado di suscitare l'esperienza propria di un altro senso",
+      "Quano vengono utilizzati i colori per stimolare specifiche sensazioni",
+      "Quando si osserva un aumento nell'arousal in concomitanza ad alcuni stimoli percettivi"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_016",
+    "question": "La scala di Likert:",
+    "type": "multiple_choice",
+    "options": [
+      "Prevede un set di dichiarazioni da ordinare lungo un continuum di difficoltà di accettabilità",
+      "È una scala che registra il comportamento di una persona in una determinata situazione",
+      "È una scala che misura l'atteggiamento di una persona verso un determinato oggetto"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_017",
+    "question": "La tecnica dello storytelling (narrazione organizzativa) è una leva manageriale utile per:",
+    "type": "multiple_choice",
+    "options": [
+      "Facilitare il processo di partecipazione e favorire il meccanismo di appartenenza",
+      "Incrementare il valore percepito del brand",
+      "Favorire la fase di apprendimento di nuovi comportamenti e la motivazione al consumo"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_018",
+    "question": "Secondo la scala Rockeach Value Survey:",
+    "type": "multiple_choice",
+    "options": [
+      "I valori sono 82 e sono raggruppati in una scala gerarchica",
+      "I valori di distinguono in terminali e strumentali",
+      "I valori sono distinguibili in interni ed esterni"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_019",
+    "question": "L'assuefazione si verifica quando:",
+    "type": "multiple_choice",
+    "options": [
+      "Categorizziamo la realtà secondo stereotipi e pregiudizi",
+      "Siamo esposti a lungo ad uno stimolo costante che per questo non ci attrae più",
+      "Apprendiamo un comportamento tramite una catena di stimolo-risposta"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_020",
+    "question": "Il paradosso della troppa scelta ci insegna che:",
+    "type": "multiple_choice",
+    "options": [
+      "Non sempre aggiungere una opzione di scelta fa aumentare le vendite",
+      "Quando scegliamo basandoci sulle emozioni è più difficile provare rimpianto",
+      "Se impieghiamo troppo tempo a scegliere rischiamo di non trovare più il prodotto ricercato"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_021",
+    "question": "Secondo la ruota delle emozioni di Plutchik, queste vengono rappresentate?",
+    "type": "multiple_choice",
+    "options": [
+      "Come prodotti delle strutture del sistema limbico",
+      "Come espressioni biologiche innate e non derivanti dalla cultura di appartenenza",
+      "A coppie, in modo polare"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_022",
+    "question": "Gli studi sull'acquisto d'impulso mettono in evidenza come:",
+    "type": "multiple_choice",
+    "options": [
+      "Non esistano significatività che ci permettano di attribuire differenze nelle varie categorie riguardo all'acquisto d'impulso",
+      "Le differenze nell'acquisto d'impulso riguardano il genere e non le categorie di prodotto",
+      "Alcune categorie di prodotto tendano ad essere più soggette all'acquisto d'impulso rispetto ad altre"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_023",
+    "question": "Il modello multiattributo elaborato da Fishbein (1983) misura:",
+    "type": "multiple_choice",
+    "options": [
+      "La relazione tra l'oggetto specifico e i possibili sostituti",
+      "La valutazione dei comportamenti agili verso un certo oggetto",
+      "I credi salienti verso un certo oggetto"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_024",
+    "question": "La list of values:",
+    "type": "multiple_choice",
+    "options": [
+      "È una scala di valori che distingue valori interni e valori esterni in 9 tipologie",
+      "È una lista di valori capace di discriminare tra le diverse culture",
+      "È una scala composta da 56 valori fondamentali"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_025",
+    "question": "Quale autore studiò la soglia differenziale?",
+    "type": "multiple_choice",
+    "options": [
+      "Weber",
+      "Lewin",
+      "Pavlov"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_026",
+    "question": "L'interesse ad acquisire le informazioni secondo procedimenti selettivi per i quali i componenti dell'audience tendono a esporsi all'informazione congeniale alle loro attitudini e a evitare i messaggi che ne sono difformi si riconduce alla:",
+    "type": "multiple_choice",
+    "options": [
+      "Homeostatical Theory",
+      "Teoria Ipodermica",
+      "Teoria degli effetti limitati"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_027",
+    "question": "Le teorie associazionistiche si fondano sul lavoro di coloro che sostengono che per spiegare il processo di apprendimento:",
+    "type": "multiple_choice",
+    "options": [
+      "Occorre studiare l'associazione tra concetti e contenuti",
+      "Occorre soffermarsi esclusivamente sul processo di associazione tra stimolo e risposta",
+      "Occorre soffermarsi esclusivamente sul processo di associazione tra punizione e rinforzo negativo"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_028",
+    "question": "Con self-awareness si intende:",
+    "type": "multiple_choice",
+    "options": [
+      "Tutto ciò che fa riferimento al confronto fra diverse rappresentazioni del self",
+      "Le motivazioni del self che riguardano i processi di autoregolazione",
+      "Lo stato di consapevolezza del sé"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_029",
+    "question": "I quattro stadi senso-motorio, pre-operazionale, operazionale-concreto e operazionale-formale di Piaget si riferiscono a:",
+    "type": "multiple_choice",
+    "options": [
+      "Lo sviluppo del bambino come consumatore",
+      "L'evoluzione della figura del bambino dal secondo dopoguerra in poi",
+      "Lo sviluppo cognitivo del bambino"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_030",
+    "question": "La gerarchia di effetti tra le componenti attitudinali e i comportamenti di consumo sono diversi a seconda:",
+    "type": "multiple_choice",
+    "options": [
+      "Delle singole necessità d'acquisto",
+      "Del coinvolgimento verso un prodotto",
+      "Delle scelte che l'individuo compie"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_031",
+    "question": "L'utilizzo di un ad alert permette ai bambini di:",
+    "type": "multiple_choice",
+    "options": [
+      "Oscurare il canale televisivo qualora la pubblicità fosse eccessivamente invasiva",
+      "Riportare quanto visualizzato sullo schermo alla categoria di pubblicità",
+      "Apprendere la differenza tra pubblicità e oggetti reali"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_032",
+    "question": "L'effetto di amplificazione sociale:",
+    "type": "multiple_choice",
+    "options": [
+      "Porta i consumatori a ostentare i propri acquisti al fine di aumentare la propria autostima",
+      "Razionalizza l'informazione sui rischi attraverso l'uso di particolari terminologie",
+      "È causa di una distorta percezione dei rischi oggettivi"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_033",
+    "question": "L'attrattività è una variabile capace di attivare:",
+    "type": "multiple_choice",
+    "options": [
+      "La via periferica di elaborazione",
+      "La via centrale di elaborazione",
+      "A seconda dei casi la via centrale o periferica di elaborazione (o entrambe in contemporanea)"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_034",
+    "question": "Le relazioni che possono instaurarsi fra brand e consumatore si declinano a tre diversi livelli:",
+    "type": "multiple_choice",
+    "options": [
+      "Sociale; strumentale; simbolico",
+      "Funzionale; psicologico-emozionale; socio-culturale",
+      "Valoriale; comportamentale; sensoriale"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_035",
+    "question": "Secondo la teoria delle due vie di Le Doux uno stimolo che richiede un'immediata reazione emotivo-comportamentale, attiva inizialmente:",
+    "type": "multiple_choice",
+    "options": [
+      "Il nucleo caudato e i gangli della base",
+      "Le strutture sub-corticali e la corteccia pre-frontale",
+      "Solo il circuito sub-corticale"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_036",
+    "question": "Secondo la tecnica psicografica elaborata da Mitchell (1983) i consumatori si dividono in due principali orientamenti:",
+    "type": "multiple_choice",
+    "options": [
+      "Inner directed / needs directed",
+      "Want directed / outer directed",
+      "Outer directed / inner directed"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_037",
+    "question": "Secondo la teoria classica della riduzione della pulsione, la motivazione origina:",
+    "type": "multiple_choice",
+    "options": [
+      "Da un comportamento finalizzato alla continua stimolazione dell'arousal",
+      "Da uno stato di tensione conseguente all'emergere di un bisogno",
+      "Da un'assenza di coerenza tra atteggiamenti e comportamenti"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  },
+  {
+    "id": "skuola_iulm_038",
+    "question": "L'atteggiamento dei bambini verso il denaro è strettamente correlato:",
+    "type": "multiple_choice",
+    "options": [
+      "Allo sviluppo individuale, al corredo genetico e al significato simbolico derivante dall'uso",
+      "Al contesto familiare, al processo di socializzazione e allo sviluppo individuale"
+    ],
+    "correct_answer": null,
+    "source": "Skuola.net: Domande esame Neuromarketing IULM (Prof. Vincenzo Russo)",
+    "source_url": "https://www.skuola.net/universita/esercitazioni/domande-esame-neuromarketing",
+    "topic": "Neuromarketing IULM"
+  }
+]

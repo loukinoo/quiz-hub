@@ -1,0 +1,26 @@
+{
+  "defaultSubject": "neuromarketing",
+  "sessionLabel": "Sessione Corrente",
+  "subjects": [
+    {
+      "id": "neuromarketing",
+      "name": "Neuromarketing",
+      "shortName": "Neuromarketing",
+      "icon": "🧠",
+      "professor": "Prof. Vincenzo Russo",
+      "academicYear": "A.A. 2024/25",
+      "status": "completed",
+      "statusLabel": "Esame dato",
+      "exam": {
+        "questionCount": 30,
+        "durationMinutes": 30,
+        "passScore": 18
+      },
+      "auditReport": "AUDIT_REPORT.md",
+      "sourceFiles": [
+        "data/questions_db.json",
+        "data/subjects/neuromarketing/manual_imports.json"
+      ]
+    }
+  ]
+}

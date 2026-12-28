@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Watcher secrets, state and logs
+watcher/config.local.env
+watcher/state/
+watcher/logs/
+
+# Raw local materials & generated standalone archives
+inbox/
+2 anno/
+IULM_Neuromarketing_Quiz.html
+IULM_Neuromarketing_Quiz.zip
