@@ -154,7 +154,14 @@
     buildSubjectSelector() {
       const select = document.getElementById('subject-selector');
       if (!select) return;
-      const subjects = this.catalog.subjects || [];
+      const defaultId = this.catalog.defaultSubject;
+      const subjects = (this.catalog.subjects || []).slice().sort((a, b) => {
+        if (a.id === defaultId) return -1;
+        if (b.id === defaultId) return 1;
+        const aDone = a.status === 'completed' ? 1 : 0;
+        const bDone = b.status === 'completed' ? 1 : 0;
+        return aDone - bDone;
+      });
       const showStatus = subjects.length > 1;
       select.innerHTML = subjects
         .map(s => {

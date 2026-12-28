@@ -1,0 +1,1122 @@
+[
+  {
+    "question": "Chi sono gli informatori (o gatekeeper) nella ricerca etnografica?",
+    "type": "multiple_choice",
+    "options": [
+      "Ricercatori esterni che studiano come entrare nella comunità",
+      "Persone estranee alla comunità che li contattano tramite email",
+      "Persone già note alla comunità che permettono di accedere al campo",
+      "Membri della comunità scelti casualmente per delle interviste"
+    ],
+    "correct_answer": "Persone già note alla comunità che permettono di accedere al campo",
+    "correct_index": 2,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale di queste caratteristiche è tipica del disegno di ricerca della metodologia qualitativa?",
+    "type": "multiple_choice",
+    "options": [
+      "Flessibile ed adattabile alle circostanze",
+      "Analiticamente strutturato fin dall'inizio",
+      "Basato su misurazioni numeriche standardizzate",
+      "Finalizzato alla verifica di ipotesi"
+    ],
+    "correct_answer": "Flessibile ed adattabile alle circostanze",
+    "correct_index": 0,
+    "topic": "Disegno della ricerca",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali elementi compongono la pentade di Burke?",
+    "type": "multiple_choice",
+    "options": [
+      "Protagonista, trama, ambientazione, conflitto, morale",
+      "Personaggio, azione, mezzo, ambiente, scopo",
+      "Soggetto, verbo, complemento, contesto, tempo",
+      "Autore, lettore, testo, genere, stile"
+    ],
+    "correct_answer": "Personaggio, azione, mezzo, ambiente, scopo",
+    "correct_index": 1,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali domande vanno evitate in un questionario?",
+    "type": "multiple_choice",
+    "options": [
+      "Domande chiuse e strutturate",
+      "Domande brevi",
+      "Domande con risposte a scelta multipla",
+      "Domande doppie"
+    ],
+    "correct_answer": "Domande doppie",
+    "correct_index": 3,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Cosa si intende per operativizzazione?",
+    "type": "multiple_choice",
+    "options": [
+      "La revisione teorica delle principali correnti di pensiero sul tema",
+      "L'analisi statistica dei dati raccolti",
+      "La scelta del campione più rappresentativo per lo studio",
+      "La trasformazione di concetti in variabili"
+    ],
+    "correct_answer": "La trasformazione di concetti in variabili",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali di questi è particolarmente diffuso per la somministrazione dei questionari?",
+    "type": "multiple_choice",
+    "options": [
+      "Observation mode: Compilato dal ricercatore tramite osservazione diretta del comportamento",
+      "Paper on: Distribuito in forma cartacea",
+      "CATI: Computer Assisted Telephone Interview",
+      "Face to face: Tramite interviste faccia a faccia"
+    ],
+    "correct_answer": "CATI: Computer Assisted Telephone Interview",
+    "correct_index": 2,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali di queste domande non trovi nel questionario?",
+    "type": "multiple_choice",
+    "options": [
+      "Domande su opinioni e atteggiamenti",
+      "Domande sulle opinioni percepite del ricercatore sull'argomento",
+      "Domande sulle caratteristiche socio-demografiche del rispondente",
+      "Domande sui comportamenti"
+    ],
+    "correct_answer": "Domande sulle opinioni percepite del ricercatore sull'argomento",
+    "correct_index": 1,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali domande vanno solitamente evitate in un questionario?",
+    "type": "multiple_choice",
+    "options": [
+      "Domande brevi",
+      "Domande chiuse e strutturate",
+      "Domande con termini complessi",
+      "Domande con risposte a scelta multipla"
+    ],
+    "correct_answer": "Domande con termini complessi",
+    "correct_index": 2,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale di queste tecniche non è tradizionalmente usata nella ricerca qualitativa?",
+    "type": "multiple_choice",
+    "options": [
+      "Osservazione partecipante",
+      "Focus group",
+      "Intervista semi-strutturata",
+      "Questionario"
+    ],
+    "correct_answer": "Questionario",
+    "correct_index": 3,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quando un campione è detto probabilistico?",
+    "type": "multiple_choice",
+    "options": [
+      "Quando il campione è scelto casualmente senza seguire alcuna regola statistica",
+      "Quando si selezionano solo i casi che probabilmente daranno risposte più interessanti",
+      "Quando sappiamo la probabilità di ciascun caso dell'universo di diventare parte del campione",
+      "Quando i partecipanti sono scelti in base alla loro disponibilità"
+    ],
+    "correct_answer": "Quando sappiamo la probabilità di ciascun caso dell'universo di diventare parte del campione",
+    "correct_index": 2,
+    "topic": "Campionamento",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "La tecnica delle scale nella ricerca sociale serve a:",
+    "type": "multiple_choice",
+    "options": [
+      "Misurare variabili strutturali",
+      "Rilevare opinioni e atteggiamenti dei soggetti",
+      "Rilevare qualitativamente le opinioni dei soggetti",
+      "Individuare relazioni causali"
+    ],
+    "correct_answer": "Rilevare opinioni e atteggiamenti dei soggetti",
+    "correct_index": 1,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Le modalità di risposta delle domande a scelte chiuse in un questionario devono essere",
+    "type": "multiple_choice",
+    "options": [
+      "Il maggio numero possibile",
+      "Il minor numero possibile",
+      "Sovrapponibili e parzialmente incomplete",
+      "Esaustive e mutuamente esclusive"
+    ],
+    "correct_answer": "Esaustive e mutuamente esclusive",
+    "correct_index": 3,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Nella costruzione di un questionario, le domande socio-demografiche:",
+    "type": "multiple_choice",
+    "options": [
+      "Vanno limitate al massimo perché costituiscono dati sensibili",
+      "Vengono poste sempre all'inizio perché sono le più veloci a cui rispondere",
+      "Possono essere inserite dove ricercatori e ricercatrici le ritengono opportune",
+      "Vengono poste generalmente alla fine, oppure all'inizio se utili come filtro"
+    ],
+    "correct_answer": "Vengono poste generalmente alla fine, oppure all'inizio se utili come filtro",
+    "correct_index": 3,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Nella fase contestuale dell'analisi dei contenuti online, a cosa servono i criteri di selezione delle \"fonti\"?",
+    "type": "multiple_choice",
+    "options": [
+      "A eliminare la necessità di interpretazione da parte di ricercatrici e ricercatori",
+      "A standardizzare automaticamente gli Users Generated Content raccolti",
+      "A includere tutti i contenuti disponibili sui social media nella maniera più ampia ed eterogenea",
+      "A circoscrivere il contesto di studio e delimitare il campo di osservazione"
+    ],
+    "correct_answer": "A circoscrivere il contesto di studio e delimitare il campo di osservazione",
+    "correct_index": 3,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "La domanda sul \"genere\" in un questionario corrisponde a una variabile",
+    "type": "multiple_choice",
+    "options": [
+      "Cardinale discreta",
+      "Dicotomica",
+      "Ordinale",
+      "Nominale"
+    ],
+    "correct_answer": "Nominale",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Con il termine response set si indica:",
+    "type": "multiple_choice",
+    "options": [
+      "Un insieme standardizzato di domande utilizzate in un questionario",
+      "La tendenza dei rispondenti a fornire risposte socialmente desiderabili",
+      "La tendenza sistematica a rispondere in modo indipendente dal contenuto delle domande",
+      "La variabilità delle risposte dovuta a errori di campionamento"
+    ],
+    "correct_answer": "La tendenza sistematica a rispondere in modo indipendente dal contenuto delle domande",
+    "correct_index": 2,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Nelle ipotesi di ricerca posso avere dei concetti complessi (libertà, benessere, etc.). Per poterli rilevare devo:",
+    "type": "multiple_choice",
+    "options": [
+      "Eliminare i concetti complessi dalla ricerca e rilevare solo quelli più semplici",
+      "Utilizzare degli indici statistici elementari",
+      "Operativizzare i concetti in variabili qualitative",
+      "Passare a concetti più semplici, detti indicatori, più facilmente operativizzabili"
+    ],
+    "correct_answer": "Passare a concetti più semplici, detti indicatori, più facilmente operativizzabili",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "La professione (es. docente, ingegnere, medico, etc.) è una variabile di tipo",
+    "type": "multiple_choice",
+    "options": [
+      "Categoriale ordinale",
+      "Categoriale nominale",
+      "Numerica discreta",
+      "Numerica continua"
+    ],
+    "correct_answer": "Categoriale nominale",
+    "correct_index": 1,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "L'affermazione \"Viviamo in una società patriarcale in cui gli uomini hanno più potere delle donne\" può essere considerata un'ipotesi operativizzabile con due sole variabili?",
+    "type": "multiple_choice",
+    "options": [
+      "No, perché è troppo generale e contiene concetti complessi non direttamente misurabili",
+      "Sì, perché mette in relazione il genere e il potere sociale",
+      "No, perché non è formulata in forma causale",
+      "Sì, perché ogni ipotesi sociologica può essere ridotta a due variabili (analisi bivariata)"
+    ],
+    "correct_answer": "No, perché è troppo generale e contiene concetti complessi non direttamente misurabili",
+    "correct_index": 0,
+    "topic": "Disegno della ricerca",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "In quale contesto il coefficiente di variazione è particolarmente utile?",
+    "type": "multiple_choice",
+    "options": [
+      "Quando si comparano dati con differenze di scala rilevanti",
+      "Quando si mettono in relazione dati anomali",
+      "Quando la media è uguale per due dataset",
+      "Quando la deviazione standard e zero"
+    ],
+    "correct_answer": "Quando si comparano dati con differenze di scala rilevanti",
+    "correct_index": 0,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale intervallo di valori può assumere il coefficiente di correlazione di Pearson?",
+    "type": "multiple_choice",
+    "options": [
+      "Da 0 a 1",
+      "Da 1 a infinito",
+      "da -1 a 1",
+      "qualunque valore positivo"
+    ],
+    "correct_answer": "da -1 a 1",
+    "correct_index": 2,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Come i quartili possono essere utili nella rappresentazione grafica dei dati?",
+    "type": "multiple_choice",
+    "options": [
+      "Creare box plot",
+      "Calcolare la media dei dati",
+      "Usati per creare istogrammi",
+      "Disegnare diagrammi di dispersione"
+    ],
+    "correct_answer": "Creare box plot",
+    "correct_index": 0,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Che informazioni fornisce un diagramma a scatola rispetto ad un istogramma?",
+    "type": "multiple_choice",
+    "options": [
+      "Grafica piu dettagliata",
+      "Mostra la dispersione e i quartili",
+      "Calcola la media",
+      "Mostra le frequenze relative"
+    ],
+    "correct_answer": "Mostra la dispersione e i quartili",
+    "correct_index": 1,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale valore rappresenta una correlazione positiva perfetta nel coefficiente di Pearson?",
+    "type": "multiple_choice",
+    "options": [
+      "1",
+      "infinito",
+      "0",
+      "3"
+    ],
+    "correct_answer": "1",
+    "correct_index": 0,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale rappresentazione grafica si usa comunemente per visualizzare una correlazione di Pearson?",
+    "type": "multiple_choice",
+    "options": [
+      "Grafico a barre",
+      "Grafico radar",
+      "Boxplot",
+      "Diagramma di dispersione"
+    ],
+    "correct_answer": "Diagramma di dispersione",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Come si calcola il coefficiente di variazione?",
+    "type": "multiple_choice",
+    "options": [
+      "Moltiplicando la media per la varianza",
+      "Sommando la media e la deviazione standard",
+      "Dividendo la deviazione standard per la media e moltiplicando per 100",
+      "Dividendo la varianza per il numero di osservazioni"
+    ],
+    "correct_answer": "Dividendo la deviazione standard per la media e moltiplicando per 100",
+    "correct_index": 2,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Genette, il cui lavoro ha influenzato l'approccio narrativo, distingue tra...",
+    "type": "multiple_choice",
+    "options": [
+      "...incipit, svolgimento e conclusione",
+      "...tema, trama e stile",
+      "...storia, racconto e narrazione",
+      "...personaggio, ambientazione e conflitto"
+    ],
+    "correct_answer": "...storia, racconto e narrazione",
+    "correct_index": 2,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Come può essere l'intervista qualitativa?",
+    "type": "multiple_choice",
+    "options": [
+      "Condotta solo tramite osservazione senza interazione verbale",
+      "Strutturata; semi-strutturata; non strutturata",
+      "Con domande a scelta multipla e scale Likert",
+      "Nessuna di queste"
+    ],
+    "correct_answer": "Strutturata; semi-strutturata; non strutturata",
+    "correct_index": 1,
+    "topic": "Intervista e focus group",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Nel campione stratificato...",
+    "type": "multiple_choice",
+    "options": [
+      "...si selezionano solo i casi più facili da contattare",
+      "...tutte le unità della popolazione hanno probabilità diversa di essere incluse senza criteri precisi",
+      "...la popolazione viene scelta completamente a caso senza considerare le caratteristiche",
+      "...la popolazione viene suddivisa in sottopopolazioni il più possibile omogenee rispetto alle variabili"
+    ],
+    "correct_answer": "...la popolazione viene suddivisa in sottopopolazioni il più possibile omogenee rispetto alle variabili",
+    "correct_index": 3,
+    "topic": "Campionamento",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale di queste affermazioni è corretta in relazione all'approccio narrativo nella sociologia?",
+    "type": "multiple_choice",
+    "options": [
+      "Le narrazioni personali hanno limitato valore analitico per la ricerca sociologica",
+      "Le storie costituiscono oggetto d'interesse sociologico",
+      "L'approccio narrativo si concentra sulla teoria letteraria applicata alle variabili",
+      "Le storie individuali sono considerate troppo soggettive per essere studiate scientificamente"
+    ],
+    "correct_answer": "Le storie costituiscono oggetto d'interesse sociologico",
+    "correct_index": 1,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Cosa sono gli scheletri di storia?",
+    "type": "multiple_choice",
+    "options": [
+      "Tipi di personaggi fissi presenti in tutte le storie",
+      "Lezioni morali ricorrenti racchiuse negli avvenimenti delle storie",
+      "Strutture fisiche o grafiche dei testi",
+      "Regole grammaticali da rispettare nella scrittura narrativa"
+    ],
+    "correct_answer": "Tipi di personaggi fissi presenti in tutte le storie",
+    "correct_index": 0,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Qual è la struttura dell'intervista semi-strutturata?",
+    "type": "multiple_choice",
+    "options": [
+      "L'intervistatore pone esclusivamente domande chiuse con risposte predefinite",
+      "Le domande sono aperte e la loro formulazione può variare a seconda della situazione",
+      "Le domande seguono rigidamente un questionario fisso senza possibilità di modifica",
+      "L'intervista è totalmente libera e priva di qualsiasi guida tematica"
+    ],
+    "correct_answer": "Le domande sono aperte e la loro formulazione può variare a seconda della situazione",
+    "correct_index": 1,
+    "topic": "Intervista e focus group",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Come possiamo considerare sociologicamente l'identità?",
+    "type": "multiple_choice",
+    "options": [
+      "Una misura statistica oggettiva",
+      "Un costrutto narrativo",
+      "Un concetto puramente biologico",
+      "Una proprietà esclusiva della personalità stabile"
+    ],
+    "correct_answer": "Un costrutto narrativo",
+    "correct_index": 1,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Cosa si intende per accesso al campo nell'etnografia?",
+    "type": "multiple_choice",
+    "options": [
+      "Entrare in un villaggio per raccogliere dati statistici sulla comunità che ci vive",
+      "Osservare la comunità solo da lontano senza interazione per mantenere l'oggettività",
+      "Entrare a far parte della vita quotidiana della comunità che si vuole studiare",
+      "Condurre interviste con partecipanti legati all'ambiente sportivo"
+    ],
+    "correct_answer": "Entrare a far parte della vita quotidiana della comunità che si vuole studiare",
+    "correct_index": 2,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale di queste caratteristiche non è propria della ricerca qualitativa?",
+    "type": "multiple_choice",
+    "options": [
+      "Un disegno di ricerca flessibile",
+      "Utilizzo di campioni non probabilistici",
+      "Generalizzabilità statistica dei risultati",
+      "Forte attenzione al significato costruito e al contesto culturale delle esperienze"
+    ],
+    "correct_answer": "Generalizzabilità statistica dei risultati",
+    "correct_index": 2,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quando si usa il concetto di \"convertito\" per descrivere la condizione del ricercatore etnografico?",
+    "type": "multiple_choice",
+    "options": [
+      "Quando lo studioso prega con i membri della comunità studiata per ottenere più dati sulle loro pratiche",
+      "Quando lo studioso raccoglie esclusivamente dati quantitativi senza contatto diretto",
+      "Quando lo studioso entra a far parte totalmente del gruppo studiato, perdendo lo sguardo esterno",
+      "Quando il ricercatore rimane completamente estraneo al gruppo studiato"
+    ],
+    "correct_answer": "Quando lo studioso entra a far parte totalmente del gruppo studiato, perdendo lo sguardo esterno",
+    "correct_index": 2,
+    "topic": "Ricerca qualitativa ed etnografia",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "La ricerca empirica si svolge attraverso alcune fasi. Quale di queste è l'ordine corretto?",
+    "type": "multiple_choice",
+    "options": [
+      "Definizione obiettivi, esplorazione letteratura, costruzione modello di analisi, raccolta dati, analisi e interpretazione",
+      "Definizione del campione, costruzione del questionario, eplorazione letteratura, raccolta dati e analisi",
+      "Sviluppo di ipotesi, definizione del campione, costruzione del questionario, raccolta e descrizione dei dati",
+      "Esplorazione letteratura, costruzione di un modello di analisi, definizione degli obiettivi, raccolta dei dati"
+    ],
+    "correct_answer": "Definizione obiettivi, esplorazione letteratura, costruzione modello di analisi, raccolta dati, analisi e interpretazione",
+    "correct_index": 0,
+    "topic": "Disegno della ricerca",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Dopo aver svolto e trascritto delle interviste qualitative devo procedere a",
+    "type": "multiple_choice",
+    "options": [
+      "Fare una lettura verticale e orizzontale del materiale qualitativo",
+      "Contare il numero di volte in cui è ripetuto un certo concetto",
+      "Cercare nelle interviste delle citazioni che confermano le ipotesi della ricerca",
+      "Inserire tutto il testo delle trascrizioni in un report di ricerca"
+    ],
+    "correct_answer": "Fare una lettura verticale e orizzontale del materiale qualitativo",
+    "correct_index": 0,
+    "topic": "Intervista e focus group",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "In un progetto di ricerca, bias ed errori possono essere connessi a:",
+    "type": "multiple_choice",
+    "options": [
+      "L'alfabetizzazione del team di ricerca e quella dei soggetti del campione",
+      "La frequenza di un corso di metodologia della ricerca da parte di chi conduce l'indagine",
+      "Ricercatrici/ricercatori, soggetti osservati, strumenti di rilevazione",
+      "Solamente alla capacità di costruzione dello strumento di rilevazione (questionario, intervista, traccia etnografica)"
+    ],
+    "correct_answer": "Ricercatrici/ricercatori, soggetti osservati, strumenti di rilevazione",
+    "correct_index": 2,
+    "topic": "Disegno della ricerca",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Nelle scienze sociali gli strumenti utilizzati per misurare la realtà (es. il questionario) vanno costruiti ad hoc e bisogna di volta in volta verificarne:",
+    "type": "multiple_choice",
+    "options": [
+      "La numerosità delle domande rispetto al numero di rispondenti",
+      "La possibilità di sottoporli a campioni ampi ed eterogenei",
+      "La pertinenza e la significatività statistica delle rilevazioni",
+      "La validità e l'attendibilità"
+    ],
+    "correct_answer": "La validità e l'attendibilità",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Secondo il paradigma positivista, la conoscenza scientifica deve basarsi su:",
+    "type": "multiple_choice",
+    "options": [
+      "Metodi di analisi statistica e semantica",
+      "Narrazioni biografiche",
+      "Contenuti generati dagli utenti",
+      "Osservazione empirica e misurazione della realtà sociale"
+    ],
+    "correct_answer": "Osservazione empirica e misurazione della realtà sociale",
+    "correct_index": 3,
+    "topic": "Disegno della ricerca",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Nella ricerca sociale, per “paradigma” si intende:",
+    "type": "multiple_choice",
+    "options": [
+      "Un sistema di presupposti teorici condivisi che orientano la ricerca",
+      "Un modello empirico di raccolta dei dati",
+      "Una tecnica di analisi statistica (che può fare uso di Excel)",
+      "Un insieme di regole operative standard"
+    ],
+    "correct_answer": "Un sistema di presupposti teorici condivisi che orientano la ricerca",
+    "correct_index": 0,
+    "topic": "Disegno della ricerca",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Cosa indica un coefficiente di correlazione di Pearson vicino a 0?",
+    "type": "multiple_choice",
+    "options": [
+      "Dati categoriali",
+      "Assenza di correlazione lineare",
+      "Correlazione negativa",
+      "Forte correlazione"
+    ],
+    "correct_answer": "Assenza di correlazione lineare",
+    "correct_index": 1,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Come si trova la mediana in un insieme pari di numeri?",
+    "type": "multiple_choice",
+    "options": [
+      "Considera il secondo numero",
+      "Considera il primo numero",
+      "Calcola la moda dei due",
+      "Media dei due centrali"
+    ],
+    "correct_answer": "Media dei due centrali",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Cosa rappresentano i quartili in un insieme di dati?",
+    "type": "multiple_choice",
+    "options": [
+      "Suddivisione dati in quattro parti uguali",
+      "Suddivisione dati in cinque parti uguali",
+      "Suddivisione dati in due parti uguali",
+      "Divisione dei dati in tre parti uguali"
+    ],
+    "correct_answer": "Suddivisione dati in quattro parti uguali",
+    "correct_index": 0,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali componenti principali compongono un diagramma a scatola?",
+    "type": "multiple_choice",
+    "options": [
+      "Media, moda, deviazione standard",
+      "Mediana, quartili, valori minimi e massimi",
+      "Asse x, asse y, legenda",
+      "Frequenze, categorie, assi"
+    ],
+    "correct_answer": "Mediana, quartili, valori minimi e massimi",
+    "correct_index": 1,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quale delle seguenti opzioni descrive correttamente la moda di un insieme di numeri?",
+    "type": "multiple_choice",
+    "options": [
+      "La differenza tra il valore massimo e minimo",
+      "La media aritmetica dell'insieme",
+      "La mediana dell'insieme",
+      "La modalità che compare più frequentemente"
+    ],
+    "correct_answer": "La modalità che compare più frequentemente",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "In un insieme di dati ordinati, come viene trovata la mediana?",
+    "type": "multiple_choice",
+    "options": [
+      "Il valore che divide a metà la distribuzione",
+      "Somma di tutti i valori diviso il numero di valori",
+      "Il valore che appare piu frequentemente",
+      "La frequenza più elevata"
+    ],
+    "correct_answer": "Il valore che divide a metà la distribuzione",
+    "correct_index": 0,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quando la covarianza è nulla, cosa indica tra due variabili?",
+    "type": "multiple_choice",
+    "options": [
+      "Che sono perfettamente correlate",
+      "Che non esiste alcuna relazione lineare",
+      "Che sono inversamente proporzionali",
+      "Che sono fortemente correlate"
+    ],
+    "correct_answer": "Che non esiste alcuna relazione lineare",
+    "correct_index": 1,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Come si calcola lo scarto quadratico medio?",
+    "type": "multiple_choice",
+    "options": [
+      "Somma dei valori diviso il numero totale di osservazioni",
+      "Differenza tra il valore massimo e minimo",
+      "Prodotto dei valori e del numero di osservazioni",
+      "Radice quadrata della media degli scarti dalla media al quadrato"
+    ],
+    "correct_answer": "Radice quadrata della media degli scarti dalla media al quadrato",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali domande vanno evitate in un questionario? (variante 2)",
+    "type": "multiple_choice",
+    "options": [
+      "Domande brevi",
+      "Domande lunghe e articolate",
+      "Domande con risposte a scelta multipla",
+      "Domande chiuse e strutturate"
+    ],
+    "correct_answer": "Domande lunghe e articolate",
+    "correct_index": 1,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Qual è la tipica struttura di un questionario?",
+    "type": "multiple_choice",
+    "options": [
+      "Ad imbuto",
+      "Ordinata casualmente per ridurre il bias",
+      "A blocchi indipendenti tra loro",
+      "Randomizzata senza ordine logico"
+    ],
+    "correct_answer": "Ad imbuto",
+    "correct_index": 0,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Che cosa rappresenta un coefficiente di variazione del 10%?",
+    "type": "multiple_choice",
+    "options": [
+      "La media è il 10% del totale",
+      "I dati hanno deviazione standard del 10%",
+      "La media è il 10% della varianza",
+      "I dati variano del 10% rispetto alla media"
+    ],
+    "correct_answer": "I dati variano del 10% rispetto alla media",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali domande vanno inserite nella parte centrale del questionario?",
+    "type": "multiple_choice",
+    "options": [
+      "Domande socio-demografiche",
+      "Domande di ringraziamento o conclusione",
+      "Domande sui contenuti più importanti per la ricerca",
+      "Domande generiche per rompere il ghiaccio"
+    ],
+    "correct_answer": "Domande sui contenuti più importanti per la ricerca",
+    "correct_index": 2,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Per quale motivo spesso si preferisce la deviazione standard alla varianza?",
+    "type": "multiple_choice",
+    "options": [
+      "Offre risultati più complessi",
+      "non esiste nessuna relazione tra i due",
+      "Permette più rapide distribuzioni dei dati",
+      "Piu interpretativo in unita originali di misura"
+    ],
+    "correct_answer": "Piu interpretativo in unita originali di misura",
+    "correct_index": 3,
+    "topic": "Variabili, misure e analisi",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  },
+  {
+    "question": "Quali di queste fasi è fondamentale per la produzione di un questionario?",
+    "type": "multiple_choice",
+    "options": [
+      "Operativizzazione dei concetti",
+      "Analisi preliminare dei dati prima di formulare le domande",
+      "Scelta del campione a prescindere dagli obiettivi dello studio",
+      "Raccolta casuale di risposte"
+    ],
+    "correct_answer": "Operativizzazione dei concetti",
+    "correct_index": 0,
+    "topic": "Questionario e survey",
+    "source": "Simulazione Blackboard (WhatsApp)",
+    "source_type": "Simulazione Esame",
+    "explanation": null,
+    "lang": "it",
+    "added_at": "2026-12-28",
+    "is_critical": false,
+    "is_expert_verified": false
+  }
+]

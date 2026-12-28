@@ -1,5 +1,5 @@
 {
-  "defaultSubject": "neuromarketing",
+  "defaultSubject": "metodologie",
   "sessionLabel": "Sessione Corrente",
   "subjects": [
     {
@@ -20,6 +20,25 @@
       "sourceFiles": [
         "data/questions_db.json",
         "data/subjects/neuromarketing/manual_imports.json"
+      ]
+    },
+    {
+      "id": "metodologie",
+      "name": "Metodologie e tecnica della ricerca sociale",
+      "shortName": "Metodologie",
+      "icon": "",
+      "professor": "",
+      "academicYear": "A.A. 2026/27",
+      "status": "active",
+      "statusLabel": "In studio",
+      "exam": {
+        "questionCount": 28,
+        "durationMinutes": 40,
+        "passScore": 17
+      },
+      "auditReport": null,
+      "sourceFiles": [
+        "data/subjects/metodologie/manual_imports.json"
       ]
     }
   ]
