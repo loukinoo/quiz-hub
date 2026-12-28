@@ -2,7 +2,7 @@
 
 ## Contesto
 
-Web app statica multi-materia di quiz per gli esami IULM (`app/`, installabile come PWA e pubblicabile via GitHub Pages), più una suite Python per gestione materie, importazione domande (PDF, scraper, immagini/WhatsApp), merge, audit, build standalone e watcher giornaliero dei bandi part-time IULM (`watcher/`).
+Web app statica multi-materia di quiz per gli esami IULM (`app/`, installabile come PWA con Service Worker offline e servita privatamente su Oracle + Tailscale HTTPS), più una suite Python per gestione materie, importazione domande (PDF, scraper, immagini/WhatsApp), merge, audit, build standalone e watcher giornaliero dei bandi part-time IULM (`watcher/`).
 
 ## Comandi
 

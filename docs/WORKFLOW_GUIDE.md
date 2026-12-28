@@ -105,21 +105,31 @@ I blocchi senza risposta corretta identificabile vengono segnalati e **scartati*
 
 ---
 
-## 4. Pubblicare su GitHub Pages (Link Fisso + PWA)
+## 4. Deploy Privato su Oracle + Tailscale (HTTPS + PWA Offline)
 
-Con il workflow già pronto in `.github/workflows/deploy-pages.yml`:
+La web app non è esposta su Internet: gira solo nella tua tailnet tramite `tailscale serve`, con certificato HTTPS valido automatico e supporto offline grazie al Service Worker (`app/sw.js`).
 
-1. Inizializza il repo Git nella cartella `/Users/lucabagini/Uni/Dede` (il `.gitignore` esclude già segreti del watcher, PDF pesanti e cache locali):
+### Configurazione iniziale (una volta sola)
+1. Nella [Tailscale Admin Console](https://login.tailscale.com/admin/dns) abilita **MagicDNS** e **HTTPS Certificates**.
+2. Sulla macchina Oracle:
    ```bash
-   git init -b main
-   git add .
-   git commit -m "Multi-subject quiz hub, watcher and Pages workflow"
+   sudo mkdir -p /srv/iulm-quiz
+   sudo chown "$USER":"$USER" /srv/iulm-quiz
+   sudo tailscale serve --bg --https=8443 /srv/iulm-quiz
    ```
-2. Crea un repository su GitHub (es. `iulm-quiz-hub`) e collegalo:
-   ```bash
-   git remote add origin https://github.com/loukinoo/quiz-hub.git
-   git push -u origin main
-   ```
-3. Su GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. Dopo circa 1 minuto avrai un link fisso `https://loukinoo.github.io/quiz-hub/`.
-5. La tua amica può aprirlo in Safari (iPhone/iPad/Mac) e fare **Condividi → Aggiungi a schermata Home**: si comporta come un'app vera e riceve tutti i tuoi futuri aggiornamenti semplicemente ricaricando la pagina dopo ogni tuo `git push`.
+   Verifica con: `tailscale serve status`.
+
+### Aggiornare l'app dal Mac (ogni volta che cambi domande o materie)
+```bash
+# Con la tua chiave SSH Oracle
+rsync -avz --delete -e "ssh -i /percorso/chiave-oracle.key" \
+  /Users/lucabagini/Uni/Dede/app/ ubuntu@instance-20261017-1525:/srv/iulm-quiz/
+```
+*(In alternativa, puoi abilitare **Tailscale SSH** sulla Oracle con `sudo tailscale set --ssh` e lanciare `rsync` senza `-e "ssh -i ..."`, oppure aggiungere un blocco `Host instance-20261017-1525` in `~/.ssh/config` con lo stesso `IdentityFile` dell'IP Oracle.)*
+
+### Installazione come PWA (anche offline)
+1. Con Tailscale attivo, apri `https://<nome-oracle>.<tuo-tailnet>.ts.net:8443/` in Safari (iPhone/iPad/Mac) o Chrome.
+2. Su Safari: **Condividi → Aggiungi a schermata Home**.
+3. Il Service Worker (`app/sw.js`) usa strategia *network-first*: quando Tailscale è attivo scarica sempre gli aggiornamenti, e quando non c'è rete o Tailscale è spento apre comunque l'ultima versione salvata offline.
+
+Per il backup del codice su GitHub puoi mantenere un repository **privato** (`.gitignore` esclude già `watcher/config.local.env`, `watcher/state/`, `watcher/logs/`, `inbox/`, `2 anno/` e i file standalone).
